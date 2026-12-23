@@ -1,0 +1,11 @@
+{
+	"appId": "app.lampara.estudios",
+	"appName": "Lámpara",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": false
+	}
+}

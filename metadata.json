@@ -1,0 +1,6 @@
+{
+  "name": "Lámpara — Creador de Estudios Bíblicos",
+  "description": "Taller editorial para diseñar, editar, profundizar e imprimir estudios bíblicos inductivos, expositivos y para grupos pequeños.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
